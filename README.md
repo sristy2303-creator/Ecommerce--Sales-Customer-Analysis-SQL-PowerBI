@@ -1,4 +1,5 @@
 🛒 Ecommerce Sales & Customer Analysis | SQL & Power BI
+
 📌 Project Overview
 This project focuses on analyzing e-commerce sales and customer data using SQL and Power BI to generate meaningful business insights and support data-driven decision-making.
 
