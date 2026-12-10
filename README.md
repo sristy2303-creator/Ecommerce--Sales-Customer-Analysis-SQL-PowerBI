@@ -9,17 +9,17 @@ This project focuses on analyzing e-commerce sales and customer data using SQL a
 -  Analyze monthly and yearly sales trends.
 -  Identify high-value customers.
 -  Track key business performance indicators (KPIs).
--  
+  
 🛠️ Tools & Technologies
-SQL – Data extraction, cleaning, transformation, and analysis.
-Power BI – Interactive dashboards and data visualization.
-Excel – Data inspection and preprocessing.
+- SQL – Data extraction, cleaning, transformation, and analysis.
+- Power BI – Interactive dashboards and data visualization.
+- Excel – Data inspection and preprocessing.
 
 📂 Project Structure
-Dataset – Raw datasets used for analysis.
-SQL-Queries – SQL scripts for data analysis.
-PowerBI-Dashboard – Power BI dashboard file.
-Dashboard-Screenshots – Dashboard preview images.
+- Dataset – Raw datasets used for analysis.
+- SQL-Queries – SQL scripts for data analysis.
+- PowerBI-Dashboard – Power BI dashboard file.
+- Dashboard-Screenshots – Dashboard preview images.
 
 📊 Key Analysis
 - Sales Performance Analysis
@@ -37,6 +37,5 @@ This project demonstrates practical SQL querying and Power BI visualization skil
 
 👤 Author
 Sristy
-Skills: SQL | Power BI | Data Analysis | Data Visualization
 
 Skills: SQL | Power BI | Data Analysis | Data Visualization
